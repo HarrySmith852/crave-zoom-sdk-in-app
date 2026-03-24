@@ -1,0 +1,14 @@
+ZOOM_CLIENT_ID="SxLDLCEzTkmDuRzLtlqOLA"
+ZOOM_CLIENT_SECRET="Ghaa2kIlcMpjr70Cl1j30pr2l6rWmDmT"
+ZOOM_SECRET_TOKEN="79rjzFYYScit9CytEpqeaQ"
+ZOOM_AUHTORIZATION_URL="https://zoom.us/oauth/authorize?response_type=code&client_id=SxLDLCEzTkmDuRzLtlqOLA&redirect_uri=http://localhost:5173"
+
+
+PORT=5000
+MONGODB_URI=mongodb://localhost:27017/zoom_app_sdk
+JWT_SECRET=replace-with-a-secure-random-secret
+CLIENT_ORIGIN=http://localhost:5173
+
+
+ZOOM_DEFAULT_MEETING_NUMBER=250 710 6748
+ZOOM_DEFAULT_MEETING_PASSCODE=Db292DhkPAIw0eY8zxDZNjbKIbeFRl.1
